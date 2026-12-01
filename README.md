@@ -380,12 +380,13 @@ Execution flow: Tool.call() → Permission check → User confirmation (if neede
 
 ## Technical Requirements
 
-- **Runtime**: Bun (with `bun:bundle` compile optimization)
+- **Runtime**: Bun 1.3.5+ (with `bun:bundle` compile optimization)
 - **Language**: TypeScript (strict mode)
-- **Minimum Node.js**: v18+
+- **Minimum Node.js**: v24+
 - **Validation**: Zod v4
 - **Linting**: Biome
 - **Version injection**: Build-time `MACRO.VERSION`
+
 
 ---
 
